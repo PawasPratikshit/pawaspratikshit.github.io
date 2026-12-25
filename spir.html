@@ -1,58 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SPIr R Package – Pawas Pratikshit</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIr R package | Pawas Pratikshit</title>
+<meta name="description" content="SPIr is an R package for computing the Segment Pivotality Index for hierarchical electoral data.">
+<meta name="author" content="Pawas Pratikshit">
+<link rel="canonical" href="https://pawaspratikshit.github.io/spir.html">
+<meta property="og:title" content="SPIr R package | Pawas Pratikshit">
+<meta property="og:description" content="SPIr is an R package for computing the Segment Pivotality Index for hierarchical electoral data.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pawaspratikshit.github.io/spir.html">
+<meta property="og:image" content="https://pawaspratikshit.github.io/1718297143772.jpeg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-    <a href="index.html" class="header-link">Pawas Pratikshit</a>
+<header class="site-header">
+<div class="wrap">
+<a class="site-name" href="index.html">Pawas Pratikshit</a>
+<nav aria-label="Main">
+<a href="index.html">About</a>
+<a href="publications.html">Research</a>
+<a href="teaching.html">Teaching</a>
+<a href="spir.html" aria-current="page">R package</a>
+<a href="cv.html">CV</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
 </header>
 
-<nav>
-    <a href="index.html">About</a>
-    <a href="cv.html">CV</a>
-    <a href="publications.html">Research</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="contact.html">Contact</a>
-</nav>
-
 <main>
-<div class="container">
-
-    <h1>SPIr: Segment Pivotality Index for Hierarchical Electoral Data</h1>
-
-    <p>
-        <strong>SPIr</strong> is an R package designed to compute and analyse the 
-        <em>Segment Pivotality Index (SPI)</em>, a diagnostic tool for hierarchical 
-        electoral systems such as Assembly Constituencies nested within Parliamentary 
-        Constituencies. SPI quantifies how pivotal each sub-unit is to the final 
-        election outcome using only meso-level data.
-    </p>
-
-    <p>
-        Although created for the Indian electoral context, <strong>SPIr is fully generalisable</strong> 
-        to any hierarchical dataset (e.g., branches within firms, districts within regions).
-    </p>
-
-    <hr>
-
-    <h2>Installation</h2>
-    <p>Install the development version from GitHub:</p>
+<div class="wrap page-head">
+<h1>SPIr: Segment Pivotality Index for hierarchical electoral data</h1>
+<p><strong>SPIr</strong> is an R package designed to compute and analyse the <em>Segment Pivotality Index (SPI)</em>, a diagnostic tool for hierarchical electoral systems such as Assembly Constituencies nested within Parliamentary Constituencies. SPI quantifies how pivotal each sub-unit is to the final election outcome using only meso-level data.</p>
+</div><div class="wrap">
+<p>Although created for the Indian electoral context, <strong>SPIr is fully generalisable</strong> to any hierarchical dataset (e.g., branches within firms, districts within regions).</p>
+<p><a class="button" href="https://github.com/PawasPratikshit/SPIr">View on GitHub</a></p>
+</div>
+<section>
+<div class="wrap">
+<h2>Installation</h2>
+<p>Install the development version from GitHub:</p>
 
     <pre><code>install.packages("remotes")
 remotes::install_github("PawasPratikshit/SPIr")
-library(SPIr)
-</code></pre>
-
-    <hr>
-
-    <h2>Documentation & Help</h2>
-    <p>
+library(SPIr)</code></pre>
+</div>
+</section><section>
+<div class="wrap">
+<h2>Documentation and Help</h2>
+<p>
         On some systems, package-level help may not open via <code>?SPIr</code>.
         The reliable way to browse the full documentation is:
     </p>
@@ -64,35 +65,33 @@ library(SPIr)
     <pre><code>?compute_spi
 ?add_spi
 ?summary_spi
-?plot_spi_distribution
-</code></pre>
-
-    <hr>
-
-    <h2>Core Functions</h2>
-    <ul>
+?plot_spi_distribution</code></pre>
+</div>
+</section><section>
+<div class="wrap">
+<h2>Core Functions</h2>
+<ul>
         <li><code>compute_spi()</code> – Compute SPI at the segment level</li>
         <li><code>add_spi()</code> – Merge SPI values into your dataset</li>
         <li><code>summary_spi()</code> – Summarise SPI patterns</li>
         <li><code>plot_spi_distribution()</code> – Visualise SPI values</li>
         <li><code>spi_help()</code> – Quick workflow guide</li>
     </ul>
-
-    <hr>
-
-    <h2>Example</h2>
-
-    <pre><code>library(SPIr)
+</div>
+</section><section>
+<div class="wrap">
+<h2>Example</h2>
+<pre><code>library(SPIr)
 library(dplyr)
 
-df <- tibble(
+df &lt;- tibble(
   pc    = c(1,1,1,1),
   ac    = c(1,1,2,2),
   cand  = c("A","B","A","B"),
   votes = c(60,40,55,45)
 )
 
-spi_df <- compute_spi(
+spi_df &lt;- compute_spi(
   df,
   pc_id     = pc,
   ac_id     = ac,
@@ -100,44 +99,44 @@ spi_df <- compute_spi(
   votes     = votes
 )
 
-spi_df
-</code></pre>
-
-    <hr>
-
-    <h2>Recommended Workflow</h2>
-    <pre><code>help(package = "SPIr")
+spi_df</code></pre>
+</div>
+</section><section>
+<div class="wrap">
+<h2>Recommended Workflow</h2>
+<pre><code>help(package = "SPIr")
 spi_help()
 
-spi_df  <- compute_spi(...)
-full_df <- add_spi(...)
+spi_df  &lt;- compute_spi(...)
+full_df &lt;- add_spi(...)
 summary_spi(spi_df)
-plot_spi_distribution(spi_df)
-</code></pre>
-
-    <hr>
-
-    <h2>Citation</h2>
-    <p>If you use <strong>SPIr</strong> in your research, please cite:</p>
+plot_spi_distribution(spi_df)</code></pre>
+</div>
+</section><section>
+<div class="wrap">
+<h2>Citation</h2>
+<p>If you use <strong>SPIr</strong> in your research, please cite:</p>
 
     <p><em>Pratikshit, Pawas. (2025). SPIr: Tools for Computing the Segment Pivotality Index.</em></p>
-
-    <hr>
-
-    <h2>Contributing</h2>
-    <p>
+</div>
+</section><section>
+<div class="wrap">
+<h2>Contributing</h2>
+<p>
         Issues, feature requests, and pull requests are welcome at:<br>
         <a href="https://github.com/PawasPratikshit/SPIr/issues" target="_blank">
             https://github.com/PawasPratikshit/SPIr/issues
         </a>
     </p>
-
 </div>
+</section>
 </main>
 
-<footer>
-    <p>&copy; 2025 Pawas Pratikshit</p>
+<footer class="site-footer">
+<div class="wrap">
+<span>&copy; 2026 Pawas Pratikshit</span>
+<span><a href="https://github.com/PawasPratikshit">GitHub</a><a href="https://www.linkedin.com/in/pawas-pratikshit-a5a10b145/">LinkedIn</a></span>
+</div>
 </footer>
-
 </body>
 </html>

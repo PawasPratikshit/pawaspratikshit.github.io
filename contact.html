@@ -1,110 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Pawas Pratikshit</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        /* Contact Form Styling */
-        .contact-container {
-            max-width: 800px;
-            width: 100%;
-        }
-
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            background: #f9f9f9;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-        }
-
-        label {
-            font-weight: bold;
-            margin-bottom: 5px;
-        }
-
-        input, textarea {
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            font-size: 1rem;
-            width: 100%;
-        }
-
-        button {
-            background: #333;
-            color: white;
-            border: none;
-            padding: 12px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 1rem;
-        }
-
-        button:hover {
-            background: blue;
-            transition: background 0.3s ease;
-        }
-
-        .other-ways {
-            margin-top: 30px;
-        }
-
-        .other-ways h3 {
-            margin-bottom: 10px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Pawas Pratikshit</title>
+<meta name="description" content="Get in touch with Pawas Pratikshit.">
+<meta name="author" content="Pawas Pratikshit">
+<link rel="canonical" href="https://pawaspratikshit.github.io/contact.html">
+<meta property="og:title" content="Contact | Pawas Pratikshit">
+<meta property="og:description" content="Get in touch with Pawas Pratikshit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pawaspratikshit.github.io/contact.html">
+<meta property="og:image" content="https://pawaspratikshit.github.io/1718297143772.jpeg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <a href="index.html" class="header-link">Pawas Pratikshit</a>
-    </header>
-    <nav>
-        <a href="index.html">About</a>
-        <a href="cv.html">CV</a>
-        <a href="publications.html">Research</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="spir.html">R Package</a>
-    </nav>
-    <main>
-        <center>
-        <div class="contact-container">
-            <h2>Contact Me</h2>
-            <p>If you'd like to get in touch, feel free to fill out the form below:</p>
-
-            <form action="https://formspree.io/f/mdkleqqp" method="POST">
-                <div>
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div>
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div>
-                    <label for="message">Concern</label>
-                    <textarea id="message" name="message" rows="4" required></textarea>
-                </div>
-                <button type="submit">Send</button>
-            </form>
-
-            <div class="other-ways">
-    <h3>Other Ways to Reach Me</h3>
-    <ul style="list-style-type: none; padding-left: 0;">
-        <li>Email: <a href="mailto:pawas.pratikshit@sciencespo.fr">pawas.pratikshit@sciencespo.fr</a></li>
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/pawas-pratikshit-a5a10b145/">Pawas Pratikshit</a></li>
-        <li>Github: https://github.com/PawasPratikshit</li>
-    </ul>
+<header class="site-header">
+<div class="wrap">
+<a class="site-name" href="index.html">Pawas Pratikshit</a>
+<nav aria-label="Main">
+<a href="index.html">About</a>
+<a href="publications.html">Research</a>
+<a href="teaching.html">Teaching</a>
+<a href="spir.html">R package</a>
+<a href="cv.html">CV</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
 </div>
-        </div>
-        <center>
-    </main>
-    <footer>
-        <p>&copy; 2024 Pawas Pratikshit</p>
-    </footer>
+</header>
+
+<main>
+<div class="wrap page-head">
+<h1>Contact</h1>
+<p>Questions about my research, data, or the R package are welcome.</p>
+</div><section>
+<div class="wrap contact">
+<form action="https://formspree.io/f/mdkleqqp" method="POST">
+<h2>Send a message</h2>
+<label for="name">Name</label>
+<input type="text" id="name" name="name" autocomplete="name" required>
+<label for="email">Email</label>
+<input type="email" id="email" name="email" autocomplete="email" required>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="6" required></textarea>
+<button class="button" type="submit">Send message</button>
+</form>
+<div>
+<h2>Elsewhere</h2>
+<dl>
+<dt>Email</dt><dd><a href="mailto:pawas.pratikshit@sciencespo.fr">pawas.pratikshit@sciencespo.fr</a></dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/pawas-pratikshit-a5a10b145/">Pawas Pratikshit</a></dd>
+<dt>GitHub</dt><dd><a href="https://github.com/PawasPratikshit">PawasPratikshit</a></dd>
+</dl>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<span>&copy; 2026 Pawas Pratikshit</span>
+<span><a href="https://github.com/PawasPratikshit">GitHub</a><a href="https://www.linkedin.com/in/pawas-pratikshit-a5a10b145/">LinkedIn</a></span>
+</div>
+</footer>
 </body>
 </html>
